@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smart School Dashboard UPT SD Negeri 060851 Medan - Portal digital sekolah modern berbasis AI" />
+  <meta name="keywords" content="SD Negeri 060851, sekolah medan, smart school, kurikulum merdeka" />
+  <title>UPT SD Negeri 060851 — Smart School Dashboard</title>
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <img src="images/logo.png" alt="Logo UPT SD Negeri 060851" />
+    <div class="nav-logo-text">
+      <div class="school-name">UPT SD Negeri 060851</div>
+      <div class="school-sub">Smart School Dashboard</div>
+    </div>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#hero">Beranda</a></li>
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#facilities">Fasilitas</a></li>
+    <li><a href="#gallery">Galeri</a></li>
+    <li><a href="#maps">Lokasi</a></li>
+    <li><a href="#contact">Kontak</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="btn-dark-toggle" id="darkToggle" title="Ganti tema">🌙</button>
+    <button class="btn-nav-cta" onclick="document.getElementById('chatFab').click()">💬 Tanya AI</button>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero">🏠 Beranda</a>
+  <a href="#stats">📊 Statistik</a>
+  <a href="#about">🏫 Tentang Sekolah</a>
+  <a href="#timeline">📅 Sejarah</a>
+  <a href="#facilities">🏢 Fasilitas</a>
+  <a href="#charts">📈 Visualisasi</a>
+  <a href="#gallery">🖼️ Galeri</a>
+  <a href="#maps">📍 Lokasi</a>
+  <a href="#contact">📞 Kontak</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-particles"></div>
+
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span>🏫</span> Sekolah Dasar Negeri · Est. 1910
+        </div>
+        <h1 class="hero-title">
+          Selamat Datang di
+          <span class="highlight">UPT SD Negeri 060851</span>
+        </h1>
+        <p class="hero-subtitle">
+          Platform digital sekolah modern berbasis AI. Jelajahi fasilitas, sejarah, dan informasi lengkap UPT SD Negeri 060851 Medan — tanpa harus datang langsung.
+        </p>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+            🏫 Jelajahi Sekolah
+          </button>
+          <button class="btn-secondary" onclick="document.getElementById('maps').scrollIntoView({behavior:'smooth'})">
+            📍 Lihat Lokasi
+          </button>
+          <button class="btn-secondary" onclick="document.getElementById('chatFab').click()">
+            🤖 Chat dengan AI
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-school-card">
+          <div class="school-logo-hero">
+            <img src="images/logo.png" alt="Logo" />
+            <div class="info">
+              <div class="name">UPT SD Negeri 060851</div>
+              <div class="npsn">NPSN: 10220784</div>
+              <div class="acc-badge">⭐ Akreditasi B</div>
+            </div>
+          </div>
+          <div class="hero-stats-grid">
+            <div class="hero-stat-item">
+              <span class="stat-val">8</span>
+              <div class="stat-lbl">Guru</div>
+            </div>
+            <div class="hero-stat-item">
+              <span class="stat-val">9</span>
+              <div class="stat-lbl">Ruang</div>
+            </div>
+            <div class="hero-stat-item">
+              <span class="stat-val">B</span>
+              <div class="stat-lbl">Akreditasi</div>
+            </div>
+            <div class="hero-stat-item">
+              <span class="stat-val">1910</span>
+              <div class="stat-lbl">Berdiri</div>
+            </div>
+            <div class="hero-stat-item">
+              <span class="stat-val">8</span>
+              <div class="stat-lbl">KM</div>
+            </div>
+            <div class="hero-stat-item">
+              <span class="stat-val">2K+</span>
+              <div class="stat-lbl">m² Luas</div>
+            </div>
+          </div>
+
+          <div class="hero-float-tag tag-1">
+            🌐 Internet Tersedia
+          </div>
+          <div class="hero-float-tag tag-2">
+            📚 Kurikulum Merdeka
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <span class="arrow">↓</span>
+  </div>
+</section>
+
+<!-- ===== STATISTICS ===== -->
+<section id="stats">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">📊 Data Sekolah</div>
+      <h2 class="section-title">Statistik <span>Sekolah Kami</span></h2>
+      <p class="section-desc">Data lengkap dan transparan tentang UPT SD Negeri 060851</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <span class="icon">👩‍🏫</span>
+        <span class="number" data-count="8">0</span>
+        <div class="label">Guru</div>
+        <div class="sublabel">Tenaga Pengajar</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="icon">👨‍💼</span>
+        <span class="number" data-count="2">0</span>
+        <div class="label">Staf</div>
+        <div class="sublabel">Tenaga Kependidikan</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="icon">🏛️</span>
+        <span class="number" data-count="9">0</span>
+        <div class="label">Ruang Kelas</div>
+        <div class="sublabel">Ruang Belajar</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="icon">📚</span>
+        <span class="number" data-count="1">0</span>
+        <div class="label">Perpustakaan</div>
+        <div class="sublabel">Ruang Literasi</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="icon">🚻</span>
+        <span class="number" data-count="8">0</span>
+        <div class="label">Kamar Mandi</div>
+        <div class="sublabel">Sanitasi Sekolah</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="icon">📐</span>
+        <span class="number" data-count="2926">0</span>
+        <div class="label">m² Luas Area</div>
+        <div class="sublabel">Total Lahan</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="icon">📅</span>
+        <span class="number" data-count="1910">0</span>
+        <div class="label">Tahun Berdiri</div>
+        <div class="sublabel">Lebih dari 1 abad</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="icon">🏅</span>
+        <span class="number">B</span>
+        <div class="label">Akreditasi</div>
+        <div class="sublabel">BAN-SM</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">🏫 Profil Sekolah</div>
+      <h2 class="section-title">Tentang <span>Sekolah Kami</span></h2>
+      <p class="section-desc">Mengenal UPT SD Negeri 060851 lebih dekat — visi, misi, dan identitas pendidikan kami</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-main-card">
+          <div class="about-logo-section">
+            <img src="images/logo.png" alt="Logo UPT SD Negeri 060851" />
+            <h3>UPT SD Negeri 060851</h3>
+            <p>Medan, Sumatera Utara</p>
+          </div>
+          <div class="about-info-list">
+            <div class="about-info-item">
+              <span class="key">NPSN</span>
+              <span class="val">10220784</span>
+            </div>
+            <div class="about-info-item">
+              <span class="key">Akreditasi</span>
+              <span class="val">B (BAN-SM)</span>
+            </div>
+            <div class="about-info-item">
+              <span class="key">Tahun Berdiri</span>
+              <span class="val">1910</span>
+            </div>
+            <div class="about-info-item">
+              <span class="key">Kurikulum</span>
+              <span class="val">Kurikulum Merdeka</span>
+            </div>
+            <div class="about-info-item">
+              <span class="key">Status</span>
+              <span class="val">Negeri (Publik)</span>
+            </div>
+            <div class="about-info-item">
+              <span class="key">Jam Operasional</span>
+              <span class="val">07:00 – 13:00 WIB</span>
+            </div>
+            <div class="about-info-item">
+              <span class="key">Hari Aktif</span>
+              <span class="val">Senin – Sabtu</span>
+            </div>
+            <div class="about-info-item">
+              <span class="key">Alamat</span>
+              <span class="val" style="text-align:right;font-size:0.75rem;">Jl. Madong Lubis 1, Medan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <h2>Membangun <span style="background:linear-gradient(135deg,#E74C3C,#F1C40F);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Generasi Cerdas</span> Bangsa</h2>
+        <p>
+          UPT SD Negeri 060851 adalah sekolah dasar negeri yang telah berdiri sejak tahun 1910 di Jalan Madong Lubis 1, Sei Kera Hilir II, Medan Perjuangan, Medan, Sumatera Utara. Dengan pengalaman lebih dari satu abad, sekolah ini telah mencetak ribuan generasi penerus bangsa.
+        </p>
+        <p>
+          Menggunakan <strong>Kurikulum Merdeka</strong>, sekolah kami berkomitmen memberikan pendidikan yang berpusat pada peserta didik, mengembangkan kreativitas, karakter, dan kemampuan berpikir kritis. Didukung oleh 8 tenaga pendidik berpengalaman dan fasilitas lengkap termasuk 9 ruang kelas, perpustakaan, dan akses internet.
+        </p>
+        <p>
+          Sebagai sekolah dengan akreditasi B, kami terus berinovasi menuju Smart School — mengintegrasikan teknologi dalam proses pembelajaran untuk mempersiapkan siswa menghadapi tantangan abad 21.
+        </p>
+
+        <div class="vision-mission">
+          <div class="vm-card">
+            <h4>🎯 Visi</h4>
+            <p>Menjadi sekolah dasar unggulan yang menghasilkan siswa berkarakter, cerdas, kreatif, dan berdaya saing global berlandaskan nilai-nilai Pancasila.</p>
+          </div>
+          <div class="vm-card">
+            <h4>🚀 Misi</h4>
+            <p>Menyelenggarakan pembelajaran inovatif berbasis Kurikulum Merdeka, mengembangkan potensi siswa secara holistik, dan membangun lingkungan belajar yang kondusif dan modern.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section id="timeline">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">📅 Jejak Sejarah</div>
+      <h2 class="section-title">Sejarah <span>Perjalanan Sekolah</span></h2>
+      <p class="section-desc">Lebih dari satu abad mendedikasikan diri untuk pendidikan bangsa</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-content">
+          <span class="year">1910</span>
+          <div class="tl-card">
+            <h4>🏫 Pendirian Sekolah</h4>
+            <p>UPT SD Negeri 060851 didirikan sebagai salah satu sekolah dasar pertama di kawasan Medan Perjuangan, melayani kebutuhan pendidikan masyarakat setempat.</p>
+          </div>
+        </div>
+        <div class="timeline-dot"><div class="dot">🏫</div></div>
+        <div class="timeline-empty"></div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-empty"></div>
+        <div class="timeline-dot"><div class="dot">📖</div></div>
+        <div class="timeline-content">
+          <span class="year">1945 – 1970</span>
+          <div class="tl-card">
+            <h4>📖 Era Kemerdekaan</h4>
+            <p>Pasca kemerdekaan Indonesia, sekolah terus berkembang dan menjadi pilar pendidikan di Medan, menyesuaikan kurikulum nasional yang baru.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-content">
+          <span class="year">1970 – 1990</span>
+          <div class="tl-card">
+            <h4>🏗️ Pembangunan Infrastruktur</h4>
+            <p>Periode pembangunan fasilitas fisik sekolah, penambahan ruang kelas, dan peningkatan sarana prasarana untuk mendukung proses belajar mengajar.</p>
+          </div>
+        </div>
+        <div class="timeline-dot"><div class="dot">🏗️</div></div>
+        <div class="timeline-empty"></div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-empty"></div>
+        <div class="timeline-dot"><div class="dot">💡</div></div>
+        <div class="timeline-content">
+          <span class="year">1990 – 2010</span>
+          <div class="tl-card">
+            <h4>💡 Modernisasi Pendidikan</h4>
+            <p>Memasuki era modernisasi dengan peningkatan kualitas tenaga pendidik, penerapan Kurikulum Berbasis Kompetensi, dan pengembangan budaya literasi sekolah.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-content">
+          <span class="year">2010 – 2020</span>
+          <div class="tl-card">
+            <h4>🌐 Adaptasi Digital</h4>
+            <p>Sekolah mulai mengintegrasikan teknologi informasi dalam pembelajaran. Pemasangan fasilitas internet dan penerapan Kurikulum 2013 yang lebih modern.</p>
+          </div>
+        </div>
+        <div class="timeline-dot"><div class="dot">🌐</div></div>
+        <div class="timeline-empty"></div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-empty"></div>
+        <div class="timeline-dot"><div class="dot">🤖</div></div>
+        <div class="timeline-content">
+          <span class="year">2024 – Kini</span>
+          <div class="tl-card">
+            <h4>🤖 Era Smart School</h4>
+            <p>Transformasi menuju Smart School dengan implementasi Kurikulum Merdeka, pengembangan platform digital sekolah, dan integrasi AI untuk meningkatkan kualitas pendidikan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACILITIES ===== -->
+<section id="facilities">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">🏢 Fasilitas</div>
+      <h2 class="section-title">Fasilitas <span>Sekolah</span></h2>
+      <p class="section-desc">Sarana dan prasarana lengkap untuk mendukung proses belajar yang optimal</p>
+    </div>
+
+    <div class="facilities-grid">
+      <div class="facility-card reveal">
+        <span class="fac-icon">🏛️</span>
+        <div class="fac-name">Ruang Kelas</div>
+        <div class="fac-count">9 Ruang Kelas</div>
+        <span class="fac-status available">✅ Tersedia</span>
+      </div>
+      <div class="facility-card reveal">
+        <span class="fac-icon">📚</span>
+        <div class="fac-name">Perpustakaan</div>
+        <div class="fac-count">1 Unit</div>
+        <span class="fac-status available">✅ Tersedia</span>
+      </div>
+      <div class="facility-card reveal">
+        <span class="fac-icon">🚻</span>
+        <div class="fac-name">Kamar Mandi</div>
+        <div class="fac-count">8 Unit</div>
+        <span class="fac-status available">✅ Tersedia</span>
+      </div>
+      <div class="facility-card reveal">
+        <span class="fac-icon">🌐</span>
+        <div class="fac-name">Internet</div>
+        <div class="fac-count">Wi-Fi Sekolah</div>
+        <span class="fac-status available">✅ Tersedia</span>
+      </div>
+      <div class="facility-card reveal">
+        <span class="fac-icon">⚡</span>
+        <div class="fac-name">Listrik</div>
+        <div class="fac-count">PLN</div>
+        <span class="fac-status available">✅ Tersedia</span>
+      </div>
+      <div class="facility-card reveal">
+        <span class="fac-icon">🔬</span>
+        <div class="fac-name">Laboratorium</div>
+        <div class="fac-count">—</div>
+        <span class="fac-status unavailable">❌ Belum Tersedia</span>
+      </div>
+      <div class="facility-card reveal">
+        <span class="fac-icon">🏃</span>
+        <div class="fac-name">Lapangan</div>
+        <div class="fac-count">Area Olahraga</div>
+        <span class="fac-status available">✅ Tersedia</span>
+      </div>
+      <div class="facility-card reveal">
+        <span class="fac-icon">🌳</span>
+        <div class="fac-name">Taman Sekolah</div>
+        <div class="fac-count">2.926 m² Total</div>
+        <span class="fac-status available">✅ Tersedia</span>
+      </div>
+    </div>
+
+    <div class="progress-section">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;" class="reveal">
+        <div>
+          <div class="progress-item">
+            <div class="progress-header">
+              <span>Ruang Kelas</span>
+              <span>9 Ruang</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header">
+              <span>Sanitasi (Kamar Mandi)</span>
+              <span>8 Unit</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="80"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header">
+              <span>Tenaga Pengajar</span>
+              <span>8 Guru</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="progress-item">
+            <div class="progress-header">
+              <span>Fasilitas Digital</span>
+              <span>Internet ✅</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header">
+              <span>Infrastruktur Umum</span>
+              <span>Listrik ✅</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="100"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header">
+              <span>Literasi (Perpustakaan)</span>
+              <span>1 Unit</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="60"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHARTS ===== -->
+<section id="charts">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">📈 Data Analitik</div>
+      <h2 class="section-title">Visualisasi <span>Data Sekolah</span></h2>
+      <p class="section-desc">Analisis data infrastruktur dan fasilitas UPT SD Negeri 060851 secara visual</p>
+    </div>
+
+    <div class="charts-grid reveal">
+      <div class="chart-card">
+        <h3>🥧 Distribusi Fasilitas</h3>
+        <canvas id="facilityPie" height="260"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>📊 Infrastruktur Sekolah</h3>
+        <canvas id="infraBar" height="260"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">🖼️ Galeri</div>
+      <h2 class="section-title">Galeri <span>Sekolah</span></h2>
+      <p class="section-desc">Suasana dan aktivitas di UPT SD Negeri 060851</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#1a2744,#2a3f55);">🏫</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Gedung Utama Sekolah</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#96281B,#C0392B);">🏛️</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Ruang Kelas Aktif</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#1a5276,#2471a3);">📚</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Perpustakaan Sekolah</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#145a32,#1e8449);">🌳</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Lingkungan Sekolah</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#7d6608,#b7950b);">🏃</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Kegiatan Olahraga</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#4a235a,#7d3c98);">🎨</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Kegiatan Seni & Kreativitas</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#1b4f72,#21618c);">🇮🇩</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Upacara Bendera</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#641e16,#922b21);">🎓</div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Wisuda & Prestasi Siswa</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Modal -->
+<div class="gallery-modal" id="galleryModal">
+  <div class="gallery-modal-content">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="gallery-modal-emoji" id="modalEmoji"></div>
+    <div class="gallery-modal-title" id="modalTitle"></div>
+    <div class="gallery-modal-desc">UPT SD Negeri 060851 — Medan Perjuangan</div>
+  </div>
+</div>
+
+<!-- ===== MAPS ===== -->
+<section id="maps">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">📍 Lokasi</div>
+      <h2 class="section-title">Temukan <span>Lokasi Kami</span></h2>
+      <p class="section-desc">Jl. Madong Lubis 1, Sei Kera Hilir II, Medan Perjuangan, Medan, Sumatera Utara</p>
+    </div>
+
+    <div class="reveal">
+      <div class="maps-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.1!2d98.706!3d3.583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KwMzUnMDAuMCJOIDk4wrA0MicyMS42IkU!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+          width="100%"
+          height="420"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Lokasi UPT SD Negeri 060851 Medan">
+        </iframe>
+      </div>
+
+      <div class="maps-actions">
+        <a href="https://maps.google.com/?q=UPT+SD+Negeri+060851+Jl+Madong+Lubis+1+Medan" target="_blank" rel="noopener">
+          <button class="btn-primary">
+            🗺️ Buka di Google Maps
+          </button>
+        </a>
+        <a href="https://maps.google.com/maps?daddr=UPT+SD+Negeri+060851+Jl+Madong+Lubis+1+Medan" target="_blank" rel="noopener">
+          <button class="btn-secondary">
+            🧭 Petunjuk Arah
+          </button>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT FOOTER ===== -->
+<footer id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="images/logo.png" alt="Logo" />
+          <div class="brand-text">
+            <div class="name">UPT SD Negeri 060851</div>
+            <div class="sub">Smart School Dashboard</div>
+          </div>
+        </div>
+        <p>
+          Platform digital resmi UPT SD Negeri 060851 Medan. Menyediakan informasi lengkap tentang sekolah kami secara modern, transparan, dan mudah diakses oleh seluruh masyarakat.
+        </p>
+        <div class="social-links">
+          <div class="social-link" title="Facebook">📘</div>
+          <div class="social-link" title="Instagram">📸</div>
+          <div class="social-link" title="YouTube">📺</div>
+          <div class="social-link" title="WhatsApp">💬</div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>🔗 Menu Cepat</h4>
+        <ul>
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#stats">Statistik</a></li>
+          <li><a href="#about">Tentang Sekolah</a></li>
+          <li><a href="#timeline">Sejarah</a></li>
+          <li><a href="#facilities">Fasilitas</a></li>
+          <li><a href="#charts">Visualisasi Data</a></li>
+          <li><a href="#gallery">Galeri</a></li>
+          <li><a href="#maps">Lokasi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>📞 Kontak</h4>
+        <div class="contact-item">
+          <span class="ci-icon">📍</span>
+          <span>Jl. Madong Lubis 1, Sei Kera Hilir II, Medan Perjuangan, Medan, Sumatera Utara 20235</span>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">🕐</span>
+          <span>Senin – Sabtu<br>07:00 – 13:00 WIB</span>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">🏅</span>
+          <span>NPSN: 10220784</span>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">📜</span>
+          <span>Akreditasi: B</span>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">📚</span>
+          <span>Kurikulum Merdeka</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2024 <span>UPT SD Negeri 060851</span> · Medan, Sumatera Utara · Dibuat dengan ❤️ untuk pendidikan Indonesia</p>
+  </div>
+</footer>
+
+<!-- ===== AI CHATBOT ===== -->
+<button class="chatbot-fab" id="chatFab" title="Chat dengan AI Sekolah">
+  🤖
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<div class="chatbot-window" id="chatWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-header-info">
+      <div class="chatbot-avatar">🤖</div>
+      <div class="chatbot-header-text">
+        <div class="bot-name">Asisten AI Sekolah</div>
+        <div class="bot-status">
+          <span class="dot-online"></span>
+          <span>UPT SD Negeri 060851</span>
+        </div>
+      </div>
+    </div>
+    <button class="chatbot-close" id="chatClose">✕</button>
+  </div>
+
+  <div class="chatbot-messages" id="chatMessages"></div>
+
+  <div class="chatbot-suggestions">
+    <div class="suggestion-chip">📚 Kurikulum</div>
+    <div class="suggestion-chip">🏛️ Fasilitas</div>
+    <div class="suggestion-chip">📍 Alamat</div>
+    <div class="suggestion-chip">🕐 Jam Sekolah</div>
+    <div class="suggestion-chip">🏅 Akreditasi</div>
+  </div>
+
+  <div class="chatbot-input-area">
+    <textarea
+      class="chatbot-input"
+      id="chatInput"
+      placeholder="Tanyakan tentang sekolah..."
+      rows="1"
+    ></textarea>
+    <button class="chatbot-send" id="chatSend">➤</button>
+  </div>
+</div>
+
+<!-- ===== MOBILE BOTTOM NAV ===== -->
+<nav class="bottom-nav">
+  <div class="bottom-nav-inner">
+    <a href="#hero" class="bottom-nav-item active">
+      <span class="nav-icon">🏠</span>
+      <span class="nav-label">Beranda</span>
+    </a>
+    <a href="#about" class="bottom-nav-item">
+      <span class="nav-icon">🏫</span>
+      <span class="nav-label">Tentang</span>
+    </a>
+    <a href="#facilities" class="bottom-nav-item">
+      <span class="nav-icon">🏢</span>
+      <span class="nav-label">Fasilitas</span>
+    </a>
+    <a href="#maps" class="bottom-nav-item">
+      <span class="nav-icon">📍</span>
+      <span class="nav-label">Lokasi</span>
+    </a>
+    <a href="#contact" class="bottom-nav-item">
+      <span class="nav-icon">📞</span>
+      <span class="nav-label">Kontak</span>
+    </a>
+  </div>
+</nav>
+
+</body>
+</html>
